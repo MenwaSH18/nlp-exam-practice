@@ -1,0 +1,150 @@
+<!-- ============================================
+     Section 05: Applied & Calculation (Q36-Q37)
+     ============================================ -->
+
+<!-- Slide: Section Header -->
+<div class="slide section-header-slide">
+    <div style="text-align: center;">
+        <p style="font-size: 1.1em; color: #0d9488; text-transform: uppercase; letter-spacing: 3px; margin-bottom: 10px;">Part 4</p>
+        <h1 style="font-size: 3em;">Applied &amp; Calculation</h1>
+        <p style="font-size: 1.2em; color: #64748b;">Computation Exercises (Q36 &ndash; Q37)</p>
+    </div>
+</div>
+
+<!-- Q36 - Question -->
+<div class="slide quiz-slide calc-slide">
+    <h1>Q36 <span class="badge-calc">Calculation</span></h1>
+    <div class="content">
+        <p class="question-text">Using the confusion matrix below, calculate: (a) Sensitivity &nbsp; (b) Specificity &nbsp; (c) Precision &nbsp; (d) Accuracy</p>
+
+        <table class="confusion-matrix">
+            <thead>
+                <tr>
+                    <th></th>
+                    <th>Predicted +</th>
+                    <th>Predicted &minus;</th>
+                    <th>Total</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="row-header">Actual +</td>
+                    <td><strong>120</strong> (TP)</td>
+                    <td><strong>30</strong> (FN)</td>
+                    <td>150</td>
+                </tr>
+                <tr>
+                    <td class="row-header">Actual &minus;</td>
+                    <td><strong>10</strong> (FP)</td>
+                    <td><strong>40</strong> (TN)</td>
+                    <td>50</td>
+                </tr>
+                <tr class="total-row">
+                    <td class="row-header">Total</td>
+                    <td>130</td>
+                    <td>70</td>
+                    <td>200</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="answer-box-long calc-answer" data-fragment="1">
+            <div class="answer-header">Working &amp; Answer</div>
+            <div class="calc-grid">
+                <div class="calc-item">
+                    <div class="calc-label">a) Sensitivity (Recall)</div>
+                    <div class="calc-formula">TP / (TP + FN) = 120 / (120 + 30) = 120/150</div>
+                    <div class="calc-result">= 0.800 &rarr; 80.0%</div>
+                </div>
+                <div class="calc-item">
+                    <div class="calc-label">b) Specificity</div>
+                    <div class="calc-formula">TN / (TN + FP) = 40 / (40 + 10) = 40/50</div>
+                    <div class="calc-result">= 0.800 &rarr; 80.0%</div>
+                </div>
+                <div class="calc-item">
+                    <div class="calc-label">c) Precision</div>
+                    <div class="calc-formula">TP / (TP + FP) = 120 / (120 + 10) = 120/130</div>
+                    <div class="calc-result">&asymp; 0.923 &rarr; 92.3%</div>
+                </div>
+                <div class="calc-item">
+                    <div class="calc-label">d) Accuracy</div>
+                    <div class="calc-formula">(TP + TN) / Total = (120 + 40) / 200 = 160/200</div>
+                    <div class="calc-result">= 0.800 &rarr; 80.0%</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="slide-number"></div>
+</div>
+
+<!-- Q37 -->
+<div class="slide quiz-slide calc-slide">
+    <h1>Q37 <span class="badge-calc">Applied</span></h1>
+    <div class="content">
+        <p class="question-text">A spam classifier is evaluated on 1,000 emails: 950 normal and 50 spam. The model correctly classifies all 950 normal emails and 30 of the 50 spam emails.</p>
+        <p class="question-sub">Draw the confusion matrix and calculate Precision, Recall, and F-Measure for the spam class.</p>
+
+        <!-- Step 1: Show confusion matrix -->
+        <div data-fragment="1">
+            <table class="confusion-matrix" style="margin-top: 15px;">
+                <thead>
+                    <tr>
+                        <th></th>
+                        <th>Pred Spam</th>
+                        <th>Pred Normal</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="row-header">Actual Spam</td>
+                        <td><strong>30</strong> (TP)</td>
+                        <td><strong>20</strong> (FN)</td>
+                    </tr>
+                    <tr>
+                        <td class="row-header">Actual Normal</td>
+                        <td><strong>0</strong> (FP)</td>
+                        <td><strong>950</strong> (TN)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Step 2: Show calculations -->
+        <div class="answer-box-long calc-answer" data-fragment="2">
+            <div class="answer-header">Calculations</div>
+            <div class="calc-grid three-col">
+                <div class="calc-item">
+                    <div class="calc-label">Precision</div>
+                    <div class="calc-formula">TP/(TP+FP) = 30/30</div>
+                    <div class="calc-result">= 100%</div>
+                </div>
+                <div class="calc-item">
+                    <div class="calc-label">Recall</div>
+                    <div class="calc-formula">TP/(TP+FN) = 30/50</div>
+                    <div class="calc-result">= 60%</div>
+                </div>
+                <div class="calc-item">
+                    <div class="calc-label">F-Measure</div>
+                    <div class="calc-formula">2&times;1.0&times;0.6 / (1.0+0.6)</div>
+                    <div class="calc-result">= 75%</div>
+                </div>
+            </div>
+            <div class="insight-box">
+                <strong>Insight:</strong> Despite 100% Precision, the model misses 40% of spam (low Recall). If the goal is to catch all spam, Recall should be improved even if it slightly reduces Precision.
+            </div>
+        </div>
+    </div>
+    <div class="slide-number"></div>
+</div>
+
+<!-- Final Slide -->
+<div class="slide section-header-slide">
+    <div style="text-align: center;">
+        <h1 style="font-size: 3em; margin-bottom: 15px;">Good Luck!</h1>
+        <p style="font-size: 1.3em; color: #64748b;">Review these questions, understand the concepts,<br>and you&rsquo;ll be well prepared for the exam.</p>
+        <div style="margin-top: 30px; font-size: 1.1em; color: #0d9488;">
+            <p style="margin: 5px 0;">37 Questions Covered</p>
+            <p style="margin: 5px 0;">MCQ + Short Answer + Applied</p>
+        </div>
+    </div>
+</div>

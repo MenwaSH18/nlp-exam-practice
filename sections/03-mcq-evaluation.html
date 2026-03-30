@@ -1,0 +1,278 @@
+<!-- ============================================
+     Section 03: MCQ - Model Evaluation (Q16-Q29)
+     ============================================ -->
+
+<!-- Slide: Section Header -->
+<div class="slide section-header-slide">
+    <div style="text-align: center;">
+        <p style="font-size: 1.1em; color: #0d9488; text-transform: uppercase; letter-spacing: 3px; margin-bottom: 10px;">Part 2</p>
+        <h1 style="font-size: 3em;">Model Evaluation</h1>
+        <p style="font-size: 1.2em; color: #64748b;">Multiple Choice Questions (Q16 &ndash; Q29)</p>
+    </div>
+</div>
+
+<!-- Q16 -->
+<div class="slide quiz-slide">
+    <h1>Q16</h1>
+    <div class="content">
+        <p class="question-text">What is the fundamental principle of model evaluation?</p>
+        <div class="options-grid">
+            <div class="option">A) Training data and test data may partially overlap</div>
+            <div class="option">B) The model should be evaluated on the same data used for training</div>
+            <div class="option">C) There must be no overlap between training data and test data</div>
+            <div class="option">D) Test data should be larger than training data</div>
+        </div>
+        <div class="answer-box" data-fragment="1">
+            <div class="answer-letter">C</div>
+            <p>Training and test data must be completely separate to get an honest estimate of how well the model generalizes to new data.</p>
+        </div>
+    </div>
+    <div class="slide-number"></div>
+</div>
+
+<!-- Q17 -->
+<div class="slide quiz-slide">
+    <h1>Q17</h1>
+    <div class="content">
+        <p class="question-text">Why is it considered &lsquo;cheating&rsquo; if training and test data overlap?</p>
+        <div class="options-grid">
+            <div class="option">A) It increases computation time unnecessarily</div>
+            <div class="option">B) The model has already seen the test examples, giving falsely high performance scores</div>
+            <div class="option">C) It makes the model too accurate for real use</div>
+            <div class="option">D) It violates data privacy regulations</div>
+        </div>
+        <div class="answer-box" data-fragment="1">
+            <div class="answer-letter">B</div>
+            <p>The model has already seen the test examples, giving falsely high performance scores that don&rsquo;t reflect real-world ability.</p>
+        </div>
+    </div>
+    <div class="slide-number"></div>
+</div>
+
+<!-- Q18 -->
+<div class="slide quiz-slide">
+    <h1>Q18</h1>
+    <div class="content">
+        <p class="question-text">In a typical train/test split, what percentage of data is commonly assigned to training?</p>
+        <div class="options-grid">
+            <div class="option">A) 50%</div>
+            <div class="option">B) 60%</div>
+            <div class="option">C) 80%</div>
+            <div class="option">D) 95%</div>
+        </div>
+        <div class="answer-box" data-fragment="1">
+            <div class="answer-letter">C</div>
+            <p>The common split is 80% training / 20% testing. This gives the model enough data to learn while keeping a reasonable test set.</p>
+        </div>
+    </div>
+    <div class="slide-number"></div>
+</div>
+
+<!-- Q19 -->
+<div class="slide quiz-slide">
+    <h1>Q19</h1>
+    <div class="content">
+        <p class="question-text">What problem arises when repeating a train/test split multiple times to fix unreliable results?</p>
+        <div class="options-grid">
+            <div class="option">A) The model underfits the training data</div>
+            <div class="option">B) Test sets begin to overlap with each other</div>
+            <div class="option">C) The training time increases exponentially</div>
+            <div class="option">D) Accuracy always improves artificially</div>
+        </div>
+        <div class="answer-box" data-fragment="1">
+            <div class="answer-letter">B</div>
+            <p>Repeated random splits cause test sets to overlap, meaning some examples are tested multiple times while others are never tested &mdash; leading to biased estimates.</p>
+        </div>
+    </div>
+    <div class="slide-number"></div>
+</div>
+
+<!-- Q20 -->
+<div class="slide quiz-slide">
+    <h1>Q20</h1>
+    <div class="content">
+        <p class="question-text">In K-Fold Cross-Validation with K=10, how many times is the model trained and evaluated?</p>
+        <div class="options-grid">
+            <div class="option">A) 1</div>
+            <div class="option">B) 5</div>
+            <div class="option">C) 10</div>
+            <div class="option">D) 100</div>
+        </div>
+        <div class="answer-box" data-fragment="1">
+            <div class="answer-letter">C</div>
+            <p>In K-Fold CV, the data is split into K folds. The model is trained K times, each time using a different fold as the test set and the remaining K&minus;1 folds for training.</p>
+        </div>
+    </div>
+    <div class="slide-number"></div>
+</div>
+
+<!-- Q21 -->
+<div class="slide quiz-slide">
+    <h1>Q21</h1>
+    <div class="content">
+        <p class="question-text">In 10-Fold Cross-Validation, what fraction of data is used for testing in each fold?</p>
+        <div class="options-grid">
+            <div class="option">A) 1/5</div>
+            <div class="option">B) 1/10</div>
+            <div class="option">C) 1/2</div>
+            <div class="option">D) 9/10</div>
+        </div>
+        <div class="answer-box" data-fragment="1">
+            <div class="answer-letter">B</div>
+            <p>With 10 folds, each fold contains 1/10 of the data. In each iteration, that 1/10 is used for testing while the other 9/10 is used for training.</p>
+        </div>
+    </div>
+    <div class="slide-number"></div>
+</div>
+
+<!-- Q22 -->
+<div class="slide quiz-slide">
+    <h1>Q22</h1>
+    <div class="content">
+        <p class="question-text">What is Leave-One-Out Cross-Validation (LOO)?</p>
+        <div class="options-grid">
+            <div class="option">A) K-Fold where K = 2</div>
+            <div class="option">B) K-Fold where K = number of total examples</div>
+            <div class="option">C) Training without any test set</div>
+            <div class="option">D) A method where 50% of data is always left out</div>
+        </div>
+        <div class="answer-box" data-fragment="1">
+            <div class="answer-letter">B</div>
+            <p>LOO is K-Fold where K equals the total number of examples. Each iteration uses exactly one example for testing and all others for training.</p>
+        </div>
+    </div>
+    <div class="slide-number"></div>
+</div>
+
+<!-- Q23 -->
+<div class="slide quiz-slide">
+    <h1>Q23</h1>
+    <div class="content">
+        <p class="question-text">What is the purpose of a validation set?</p>
+        <div class="options-grid">
+            <div class="option">A) Final performance reporting</div>
+            <div class="option">B) Building the model</div>
+            <div class="option">C) Tuning hyperparameters during model development</div>
+            <div class="option">D) Replacing the training set when data is small</div>
+        </div>
+        <div class="answer-box" data-fragment="1">
+            <div class="answer-letter">C</div>
+            <p>The validation set is used to tune hyperparameters and make design decisions during development, keeping the test set untouched for final evaluation.</p>
+        </div>
+    </div>
+    <div class="slide-number"></div>
+</div>
+
+<!-- Q24 -->
+<div class="slide quiz-slide">
+    <h1>Q24</h1>
+    <div class="content">
+        <p class="question-text">In a confusion matrix, what does a False Positive (FP) represent?</p>
+        <div class="options-grid">
+            <div class="option">A) Positive example correctly predicted as positive</div>
+            <div class="option">B) Negative example correctly predicted as negative</div>
+            <div class="option">C) Negative example incorrectly predicted as positive</div>
+            <div class="option">D) Positive example incorrectly predicted as negative</div>
+        </div>
+        <div class="answer-box" data-fragment="1">
+            <div class="answer-letter">C</div>
+            <p>A False Positive means the model predicted &ldquo;positive&rdquo; but the actual class was &ldquo;negative&rdquo; &mdash; a false alarm.</p>
+        </div>
+    </div>
+    <div class="slide-number"></div>
+</div>
+
+<!-- Q25 -->
+<div class="slide quiz-slide">
+    <h1>Q25</h1>
+    <div class="content">
+        <p class="question-text">Which metric answers: &lsquo;Out of all real positive examples, how many did we correctly predict?&rsquo;</p>
+        <div class="options-grid">
+            <div class="option">A) Precision</div>
+            <div class="option">B) Specificity</div>
+            <div class="option">C) Accuracy</div>
+            <div class="option">D) Recall (Sensitivity)</div>
+        </div>
+        <div class="answer-box" data-fragment="1">
+            <div class="answer-letter">D</div>
+            <p>Recall = TP / (TP + FN). It measures how many of the actual positives the model successfully identified.</p>
+        </div>
+    </div>
+    <div class="slide-number"></div>
+</div>
+
+<!-- Q26 -->
+<div class="slide quiz-slide">
+    <h1>Q26</h1>
+    <div class="content">
+        <p class="question-text">Given TP=80, FP=20, FN=10, TN=90, what is the Precision?</p>
+        <div class="options-grid">
+            <div class="option">A) 80/90</div>
+            <div class="option">B) 80/100</div>
+            <div class="option">C) 80/170</div>
+            <div class="option">D) 80/200</div>
+        </div>
+        <div class="answer-box" data-fragment="1">
+            <div class="answer-letter">B</div>
+            <p>Precision = TP / (TP + FP) = 80 / (80 + 20) = 80/100 = 0.80 (80%)</p>
+        </div>
+    </div>
+    <div class="slide-number"></div>
+</div>
+
+<!-- Q27 -->
+<div class="slide quiz-slide">
+    <h1>Q27</h1>
+    <div class="content">
+        <p class="question-text">The F-Measure is defined as:</p>
+        <div class="options-grid">
+            <div class="option">A) (Precision + Recall) / 2</div>
+            <div class="option">B) 2 &times; Precision &times; Recall / (Precision + Recall)</div>
+            <div class="option">C) Precision &times; Recall</div>
+            <div class="option">D) Precision / Recall</div>
+        </div>
+        <div class="answer-box" data-fragment="1">
+            <div class="answer-letter">B</div>
+            <p>The F-Measure (F1) is the harmonic mean of Precision and Recall: F1 = 2PR / (P + R). It balances both metrics into a single score.</p>
+        </div>
+    </div>
+    <div class="slide-number"></div>
+</div>
+
+<!-- Q28 -->
+<div class="slide quiz-slide">
+    <h1>Q28</h1>
+    <div class="content">
+        <p class="question-text">Which averaging method gives equal weight to each individual example across all folds?</p>
+        <div class="options-grid">
+            <div class="option">A) Macro-averaging</div>
+            <div class="option">B) Micro-averaging</div>
+            <div class="option">C) Weighted averaging</div>
+            <div class="option">D) Leave-one-out averaging</div>
+        </div>
+        <div class="answer-box" data-fragment="1">
+            <div class="answer-letter">B</div>
+            <p>Micro-averaging pools all individual TP, FP, FN counts across folds/classes, giving equal weight to each example rather than each class.</p>
+        </div>
+    </div>
+    <div class="slide-number"></div>
+</div>
+
+<!-- Q29 -->
+<div class="slide quiz-slide">
+    <h1>Q29</h1>
+    <div class="content">
+        <p class="question-text">For multi-class evaluation with classes A, B, and C, how many binary evaluations are needed?</p>
+        <div class="options-grid">
+            <div class="option">A) 1</div>
+            <div class="option">B) 2</div>
+            <div class="option">C) 3</div>
+            <div class="option">D) 6</div>
+        </div>
+        <div class="answer-box" data-fragment="1">
+            <div class="answer-letter">C</div>
+            <p>Each class gets one binary evaluation (one-vs-rest): A vs. not-A, B vs. not-B, C vs. not-C = 3 evaluations total.</p>
+        </div>
+    </div>
+    <div class="slide-number"></div>
+</div>

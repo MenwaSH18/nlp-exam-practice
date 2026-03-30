@@ -1,0 +1,297 @@
+<!-- ============================================
+     Section 02: MCQ - ML Basics (Q1-Q15)
+     ============================================ -->
+
+<!-- Slide: Section Header -->
+<div class="slide section-header-slide">
+    <div style="text-align: center;">
+        <p style="font-size: 1.1em; color: #0d9488; text-transform: uppercase; letter-spacing: 3px; margin-bottom: 10px;">Part 1</p>
+        <h1 style="font-size: 3em;">ML Basics</h1>
+        <p style="font-size: 1.2em; color: #64748b;">Multiple Choice Questions (Q1 &ndash; Q15)</p>
+    </div>
+</div>
+
+<!-- Q1 -->
+<div class="slide quiz-slide">
+    <h1>Q1</h1>
+    <div class="content">
+        <p class="question-text">Which of the following best defines Machine Learning?</p>
+        <div class="options-grid">
+            <div class="option">A) Writing explicit rules for a computer to follow</div>
+            <div class="option">B) Automatically learning a model from past data to make predictions</div>
+            <div class="option">C) Storing large amounts of data in databases</div>
+            <div class="option">D) Programming a computer using natural language</div>
+        </div>
+        <div class="answer-box" data-fragment="1">
+            <div class="answer-letter">B</div>
+            <p>ML automatically learns a model (expertise) from past data (experience) to make predictions &mdash; no manual rule writing is required.</p>
+        </div>
+    </div>
+    <div class="slide-number"></div>
+</div>
+
+<!-- Q2 -->
+<div class="slide quiz-slide">
+    <h1>Q2</h1>
+    <div class="content">
+        <p class="question-text">In Machine Learning terminology, what is called the &lsquo;Target&rsquo;?</p>
+        <div class="options-grid">
+            <div class="option">A) The input data fed to the model</div>
+            <div class="option">B) The algorithm used for training</div>
+            <div class="option">C) The value or category we want to predict</div>
+            <div class="option">D) The size of the training dataset</div>
+        </div>
+        <div class="answer-box" data-fragment="1">
+            <div class="answer-letter">C</div>
+            <p>The target (also called label or output) is what the model is trying to predict &mdash; e.g., spam/not spam, disease name, stock price.</p>
+        </div>
+    </div>
+    <div class="slide-number"></div>
+</div>
+
+<!-- Q3 -->
+<div class="slide quiz-slide">
+    <h1>Q3</h1>
+    <div class="content">
+        <p class="question-text">Which of the following is an example of a Classification task?</p>
+        <div class="options-grid">
+            <div class="option">A) Predicting tomorrow&rsquo;s stock price</div>
+            <div class="option">B) Estimating a patient&rsquo;s dosage amount</div>
+            <div class="option">C) Detecting whether an email is spam or not spam</div>
+            <div class="option">D) Forecasting monthly sales revenue</div>
+        </div>
+        <div class="answer-box" data-fragment="1">
+            <div class="answer-letter">C</div>
+            <p>Classification predicts a category (spam/not spam). Predicting stock prices or dosage amounts are Regression tasks since they predict numerical values.</p>
+        </div>
+    </div>
+    <div class="slide-number"></div>
+</div>
+
+<!-- Q4 -->
+<div class="slide quiz-slide">
+    <h1>Q4</h1>
+    <div class="content">
+        <p class="question-text">What is the &lsquo;generalization&rsquo; property in Machine Learning?</p>
+        <div class="options-grid">
+            <div class="option">A) The ability to memorize all training examples exactly</div>
+            <div class="option">B) The ability to perform well on new, unseen examples</div>
+            <div class="option">C) Using the largest possible dataset for training</div>
+            <div class="option">D) Applying the same algorithm to every problem</div>
+        </div>
+        <div class="answer-box" data-fragment="1">
+            <div class="answer-letter">B</div>
+            <p>Generalization means the learned model performs well on data it has never seen during training &mdash; this is the ultimate goal of ML.</p>
+        </div>
+    </div>
+    <div class="slide-number"></div>
+</div>
+
+<!-- Q5 -->
+<div class="slide quiz-slide">
+    <h1>Q5</h1>
+    <div class="content">
+        <p class="question-text">In the Machine Learning workflow, what does &lsquo;Training Data&rsquo; refer to?</p>
+        <div class="options-grid">
+            <div class="option">A) Data used to evaluate the final model performance</div>
+            <div class="option">B) Raw data that has not been processed yet</div>
+            <div class="option">C) Labeled examples of features paired with their targets used to learn the model</div>
+            <div class="option">D) A subset of data held out for final testing</div>
+        </div>
+        <div class="answer-box" data-fragment="1">
+            <div class="answer-letter">C</div>
+            <p>Training data is the labeled dataset &mdash; pairs of (features, target) &mdash; that the learning algorithm uses to find patterns and build the model.</p>
+        </div>
+    </div>
+    <div class="slide-number"></div>
+</div>
+
+<!-- Q6 -->
+<div class="slide quiz-slide">
+    <h1>Q6</h1>
+    <div class="content">
+        <p class="question-text">Which of the following is NOT a reason to use Machine Learning?</p>
+        <div class="options-grid">
+            <div class="option">A) The task is too complex to program with manual rules</div>
+            <div class="option">B) The task requires adapting to changes over time</div>
+            <div class="option">C) A precise mathematical formula already exists for the task</div>
+            <div class="option">D) The task involves very large datasets with many features</div>
+        </div>
+        <div class="answer-box" data-fragment="1">
+            <div class="answer-letter">C</div>
+            <p>When an analytic solution (formula) already exists &mdash; like area = &pi;r&sup2; &mdash; ML is unnecessary. ML shines when rules are unknown or too complex to write manually.</p>
+        </div>
+    </div>
+    <div class="slide-number"></div>
+</div>
+
+<!-- Q7 -->
+<div class="slide quiz-slide">
+    <h1>Q7</h1>
+    <div class="content">
+        <p class="question-text">What is the key fundamental assumption of Machine Learning?</p>
+        <div class="options-grid">
+            <div class="option">A) Training data must be larger than test data</div>
+            <div class="option">B) Training and test examples must come from the same data distribution</div>
+            <div class="option">C) The model must be tested before training</div>
+            <div class="option">D) Features must always be numerical</div>
+        </div>
+        <div class="answer-box" data-fragment="1">
+            <div class="answer-letter">B</div>
+            <p>If training and test data come from different distributions, the model&rsquo;s learned patterns won&rsquo;t apply to new data and ML will fail.</p>
+        </div>
+    </div>
+    <div class="slide-number"></div>
+</div>
+
+<!-- Q8 -->
+<div class="slide quiz-slide">
+    <h1>Q8</h1>
+    <div class="content">
+        <p class="question-text">Which ML technique type does NOT require manual feature engineering?</p>
+        <div class="options-grid">
+            <div class="option">A) Rule-based methods</div>
+            <div class="option">B) Statistical methods</div>
+            <div class="option">C) Deep Learning</div>
+            <div class="option">D) Decision Trees</div>
+        </div>
+        <div class="answer-box" data-fragment="1">
+            <div class="answer-letter">C</div>
+            <p>Deep Learning can work directly on raw data (pixels, raw text) and learns its own feature representations automatically &mdash; a key advantage over other techniques.</p>
+        </div>
+    </div>
+    <div class="slide-number"></div>
+</div>
+
+<!-- Q9 -->
+<div class="slide quiz-slide">
+    <h1>Q9</h1>
+    <div class="content">
+        <p class="question-text">What does a Regression model predict?</p>
+        <div class="options-grid">
+            <div class="option">A) A category from a fixed set of classes</div>
+            <div class="option">B) A binary yes/no decision</div>
+            <div class="option">C) A continuous numerical value</div>
+            <div class="option">D) A sequence of words</div>
+        </div>
+        <div class="answer-box" data-fragment="1">
+            <div class="answer-letter">C</div>
+            <p>Regression predicts a numerical value &mdash; e.g., a stock price, a temperature, or a dosage amount.</p>
+        </div>
+    </div>
+    <div class="slide-number"></div>
+</div>
+
+<!-- Q10 -->
+<div class="slide quiz-slide">
+    <h1>Q10</h1>
+    <div class="content">
+        <p class="question-text">Which of the following is an example of a Regression task?</p>
+        <div class="options-grid">
+            <div class="option">A) Classifying a movie review as positive or negative</div>
+            <div class="option">B) Identifying the sense of an ambiguous word</div>
+            <div class="option">C) Predicting optimal airline ticket prices</div>
+            <div class="option">D) Detecting fraud in a credit card transaction</div>
+        </div>
+        <div class="answer-box" data-fragment="1">
+            <div class="answer-letter">C</div>
+            <p>Predicting a price is a numerical prediction &rarr; Regression. The other options predict categories &rarr; Classification.</p>
+        </div>
+    </div>
+    <div class="slide-number"></div>
+</div>
+
+<!-- Q11 -->
+<div class="slide quiz-slide">
+    <h1>Q11</h1>
+    <div class="content">
+        <p class="question-text">Na&iuml;ve Bayes and Hidden Markov Models (HMMs) belong to which category of ML techniques?</p>
+        <div class="options-grid">
+            <div class="option">A) Numerical functions</div>
+            <div class="option">B) Symbolic functions</div>
+            <div class="option">C) Instance-based functions</div>
+            <div class="option">D) Probabilistic Graphical Models</div>
+        </div>
+        <div class="answer-box" data-fragment="1">
+            <div class="answer-letter">D</div>
+            <p>Na&iuml;ve Bayes, Bayesian Networks, HMMs, and Markov Networks all belong to the Probabilistic Graphical Models family &mdash; they represent uncertainty using probability distributions.</p>
+        </div>
+    </div>
+    <div class="slide-number"></div>
+</div>
+
+<!-- Q12 -->
+<div class="slide quiz-slide">
+    <h1>Q12</h1>
+    <div class="content">
+        <p class="question-text">What is &lsquo;Feature Engineering&rsquo;?</p>
+        <div class="options-grid">
+            <div class="option">A) The process of collecting raw data from multiple sources</div>
+            <div class="option">B) The skill of selecting and constructing the most informative features for a task</div>
+            <div class="option">C) Automatically building a neural network architecture</div>
+            <div class="option">D) Converting target labels into numerical codes</div>
+        </div>
+        <div class="answer-box" data-fragment="1">
+            <div class="answer-letter">B</div>
+            <p>Feature engineering is the process of deciding which input features to use &mdash; and how to represent them &mdash; to give the ML algorithm the best chance of finding useful patterns.</p>
+        </div>
+    </div>
+    <div class="slide-number"></div>
+</div>
+
+<!-- Q13 -->
+<div class="slide quiz-slide">
+    <h1>Q13</h1>
+    <div class="content">
+        <p class="question-text">What happens if irrelevant (extraneous) features are included in the training data?</p>
+        <div class="options-grid">
+            <div class="option">A) The model always improves because more information is available</div>
+            <div class="option">B) The model may become confused and its accuracy may decrease</div>
+            <div class="option">C) The training time decreases significantly</div>
+            <div class="option">D) The model automatically ignores them without any effect</div>
+        </div>
+        <div class="answer-box" data-fragment="1">
+            <div class="answer-letter">B</div>
+            <p>Extraneous features add noise and can mislead the learning algorithm, often reducing accuracy. Good feature selection is critical for model performance.</p>
+        </div>
+    </div>
+    <div class="slide-number"></div>
+</div>
+
+<!-- Q14 -->
+<div class="slide quiz-slide">
+    <h1>Q14</h1>
+    <div class="content">
+        <p class="question-text">Which of the following NLP tasks is best described as a Classification problem?</p>
+        <div class="options-grid">
+            <div class="option">A) Predicting the length of a document</div>
+            <div class="option">B) Estimating the reading time of an article</div>
+            <div class="option">C) Determining whether a sentence expresses positive or negative sentiment</div>
+            <div class="option">D) Counting word frequencies in a corpus</div>
+        </div>
+        <div class="answer-box" data-fragment="1">
+            <div class="answer-letter">C</div>
+            <p>Sentiment analysis assigns a discrete category (positive/negative) to text &rarr; Classification. Predicting lengths or counts are numerical &rarr; Regression.</p>
+        </div>
+    </div>
+    <div class="slide-number"></div>
+</div>
+
+<!-- Q15 -->
+<div class="slide quiz-slide">
+    <h1>Q15</h1>
+    <div class="content">
+        <p class="question-text">Which of the following is a key advantage of rule-based ML techniques over statistical techniques?</p>
+        <div class="options-grid">
+            <div class="option">A) They are generally more accurate</div>
+            <div class="option">B) They can handle millions of features easily</div>
+            <div class="option">C) They are human-interpretable and easier to understand</div>
+            <div class="option">D) They do not require any training data</div>
+        </div>
+        <div class="answer-box" data-fragment="1">
+            <div class="answer-letter">C</div>
+            <p>Rule-based techniques produce outputs humans can read and verify (e.g., if-then rules, decision trees). Statistical and deep learning models are often &lsquo;black boxes&rsquo;.</p>
+        </div>
+    </div>
+    <div class="slide-number"></div>
+</div>
